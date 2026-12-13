@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#faf9f5">
+    <meta name="description"
+        content="Laporan Praktik Kerja Lapangan I Wayan Agus Aditya Pratama di One Step Solution Bali.">
+    <title>Laporan PKL — One Step Solution Bali</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Lewati ke isi laporan</a>
+    <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-fill"></span></div>
+    <header class="topbar">
+        <a class="brand" href="#beranda" aria-label="Catatan PKL, beranda">
+            <span class="brand-mark" aria-hidden="true">PKL</span>
+            <span class="brand-copy"><strong>Catatan PKL</strong><small>ONE STEP SOLUTION BALI</small></span>
+        </a>
+        <div class="topbar-actions">
+            <span class="edition-label"><span class="status-dot"></span> JURNAL PRAKTIK · 2026</span>
+            <button class="icon-button" id="search-toggle" type="button" aria-label="Cari isi laporan"
+                title="Cari laporan">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                    <path d="m16 16 4.5 4.5"></path>
+                </svg>
+            </button>
+            <button class="icon-button" id="theme-toggle" type="button" aria-label="Aktifkan tema gelap"
+                title="Ganti tema">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20.2 15.4A8.3 8.3 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <section id="home-view" class="home-view" aria-labelledby="home-title">
+            <div class="home-grid">
+                <div class="home-copy reveal">
+                    <p class="eyebrow home-eyebrow">CATATAN PRAKTIK <span aria-hidden="true">/</span> DENPASAR, BALI</p>
+                    <h1 id="home-title">Belajar di<br>luar <em>kelas.</em></h1>
+                    <p class="home-description">Selama PKL di One Step Solution Bali, saya berkesempatan berbicara di depan siswa, membantu mengelola expo internasional, serta mengerjakan desain dan pengembangan web.</p>
+                    <div class="home-highlights" aria-label="Bidang pengalaman">
+                        <span>Komunikasi</span><span>Event internasional</span><span>Desain &amp; web</span>
+                    </div>
+                    <div class="author-row">
+                        <span><strong>I Wayan Agus Aditya Pratama</strong><small>SMK TI Bali Global Denpasar · NIS
+                                7502</small></span>
+                    </div>
+                    <div class="home-actions">
+                        <button class="button button-primary" id="start-reading" type="button">
+                            Kenali OSS Bali <span aria-hidden="true">↗</span>
+                        </button>
+                        <a class="button button-secondary" href="#project-gallery">
+                            Lihat cerita kegiatan <span aria-hidden="true">↓</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-photo-stage reveal" aria-label="Dokumentasi kegiatan Praktik Kerja Lapangan">
+                    <figure class="hero-photo-main">
+                        <img src="./assets/report/expo-2026.jpg" alt="Peserta dan panitia dalam International Education EXPO 2026 di Four Star Renon" width="1600" height="900" fetchpriority="high">
+                        <figcaption>
+                            <span>DOKUMENTASI KEGIATAN · 2026</span>
+                            <strong>International Education EXPO</strong>
+                            <small>Hampir 500 peserta hadir di Four Star Renon.</small>
+                        </figcaption>
+                    </figure>
+                    <figure class="hero-photo-detail">
+                        <img src="./assets/report/annual-meeting.jpg" alt="Tim One Step Solution Bali dalam meeting tahunan" width="1600" height="900" loading="lazy" decoding="async">
+                        <figcaption>Meeting tahunan · OSS Bali</figcaption>
+                    </figure>
+                </div>
+            </div>
+            <div class="home-bottom reveal">
+                <div class="home-meta"><span class="meta-label">TEMPAT PRAKTIK</span><strong>One Step Solution Bali</strong></div>
+                <div class="home-meta"><span class="meta-label">KONSENTRASI KEAHLIAN</span><strong>Rekayasa Perangkat Lunak</strong></div>
+                <button class="chapter-overview-link" id="explore-chapters" type="button">Jelajahi laporan <span
+                        aria-hidden="true">↓</span></button>
+            </div>
+            <section class="company-overview reveal" id="company-overview" aria-labelledby="company-overview-title">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow-line"></span>TEMPAT SAYA BELAJAR</p>
+                        <h2 id="company-overview-title">Mengenal One Step Solution Bali.</h2>
+                    </div>
+                    <button class="text-link" id="read-company-overview" type="button">
+                        Baca tinjauan lengkap <span aria-hidden="true">↗</span>
+                    </button>
+                </div>
+                <div class="company-overview-content" id="company-overview-content"></div>
+            </section>
+            <section class="experience-section reveal" id="experience" aria-labelledby="experience-title">
+                <div class="section-heading experience-heading">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow-line"></span>SELAMA PRAKTIK KERJA</p>
+                        <h2 id="experience-title">Hal-hal yang saya pelajari.</h2>
+                        <p class="section-intro">Pilih pengalaman untuk melihat cerita dan keterampilan yang saya bawa pulang.</p>
+                    </div>
+                    <span class="section-count">05 KOMPETENSI</span>
+                </div>
+                <div class="experience-layout">
+                    <div class="experience-grid" id="experience-grid" role="group" aria-label="Pilih kompetensi"></div>
+                    <article class="experience-detail" id="experience-detail" aria-live="polite"></article>
+                </div>
+            </section>
+            <section class="project-gallery reveal" id="project-gallery" aria-labelledby="gallery-title">
+                <div class="gallery-heading">
+                    <div>
+                        <p class="eyebrow">FOTO KEGIATAN</p>
+                        <h2 id="gallery-title">Kegiatan yang saya ikuti.</h2>
+                        <p class="gallery-intro">Dari ruang kelas sampai pertemuan internasional—beberapa momen selama praktik.</p>
+                    </div>
+                    <div class="gallery-controls" aria-label="Kontrol galeri kegiatan">
+                        <button class="gallery-arrow" id="gallery-prev" type="button" aria-label="Tampilkan kegiatan sebelumnya">←</button>
+                        <button class="gallery-arrow" id="gallery-next" type="button" aria-label="Tampilkan kegiatan berikutnya">→</button>
+                    </div>
+                </div>
+                <div class="gallery-frame" id="gallery-frame" aria-live="polite">
+                    <figure class="gallery-slide is-active" id="gallery-slide">
+                        <div class="gallery-image-wrap">
+                            <img id="gallery-image" src="./assets/report/expo-2026.jpg" alt="Peserta dan panitia One Step Solution Bali dalam International Education EXPO 2026" width="1600" height="900" loading="lazy" decoding="async">
+                        </div>
+                        <figcaption class="gallery-caption">
+                            <span class="gallery-index" id="gallery-index">01 / 05</span>
+                            <span class="gallery-copy"><strong id="gallery-name">International Education EXPO 2026</strong><small id="gallery-description">Diselenggarakan di Four Star Renon dan dihadiri hampir 500 peserta.</small></span>
+                            <a class="gallery-chapter-link" href="#experience">Lihat kompetensi <span aria-hidden="true">↗</span></a>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="gallery-bottom">
+                    <div class="gallery-dots" id="gallery-dots" role="group" aria-label="Pilih kegiatan"></div>
+                    <span class="gallery-source">Dokumentasi kegiatan selama Praktik Kerja Lapangan.</span>
+                </div>
+            </section>
+            <section class="chapter-preview reveal" id="chapter-preview" aria-label="Topik laporan">
+                <div class="preview-heading">
+                    <div>
+                        <p class="eyebrow">ISI LAPORAN</p>
+                        <h2>Jelajahi isi laporan.</h2>
+                    </div>
+                    <span class="preview-caption">Pilih topik untuk mulai membaca</span>
+                </div>
+                <div class="preview-grid" id="preview-grid"></div>
+            </section>
+        </section>
+
+        <section id="reader-view" class="reader-view is-hidden" aria-label="Pembaca laporan">
+            <div class="reader-progress" aria-hidden="true"><span id="progress-fill"></span></div>
+            <button class="mobile-chapters" id="mobile-chapters-toggle" type="button" aria-expanded="false">
+                <span class="mobile-chapters-icon" aria-hidden="true">≡</span>
+                <span id="mobile-chapter-name">Daftar topik</span>
+                <span aria-hidden="true">⌄</span>
+            </button>
+            <div class="reader-layout">
+                <aside class="chapter-sidebar" id="chapter-sidebar" aria-label="Navigasi topik">
+                    <button class="back-home" id="back-home" type="button"><span aria-hidden="true">←</span> Kembali ke
+                        sampul</button>
+                    <div class="sidebar-heading"><span>DAFTAR ISI</span><span id="chapter-count">04 BAB</span></div>
+                    <nav id="chapter-nav" aria-label="Pilih topik"></nav>
+                    <div class="sidebar-note">
+                        <span class="sidebar-note-mark" aria-hidden="true">“</span>
+                        <p>Pengalaman adalah guru terbaik untuk setiap langkah berikutnya.</p>
+                        <span class="sidebar-note-byline">CATATAN PERJALANAN · 2026</span>
+                    </div>
+                </aside>
+                <article class="chapter-reader" id="chapter-article" aria-live="polite"></article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="footer-brand" href="#beranda"><span class="brand-mark" aria-hidden="true">PKL</span> Catatan PKL</a>
+        <span>I Wayan Agus Aditya Pratama · Denpasar, Bali</span>
+        <a class="footer-top" href="#beranda" aria-label="Kembali ke atas">Kembali ke atas ↑</a>
+    </footer>
+
+    <div class="search-overlay is-hidden" id="search-overlay" role="dialog" aria-modal="true"
+        aria-labelledby="search-title">
+        <div class="search-panel">
+            <div class="search-panel-heading">
+                <div>
+                    <p class="eyebrow">PENELUSURAN</p>
+                    <h2 id="search-title">Cari di dalam laporan.</h2>
+                </div><button class="icon-button" id="search-close" type="button"
+                    aria-label="Tutup pencarian">×</button>
+            </div>
+            <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                    <path d="m16 16 4.5 4.5"></path>
+                </svg><input id="search-input" type="search" placeholder="Coba “Next.js” atau “struktur organisasi”"
+                    autocomplete="off"></label>
+            <p class="search-hint" id="search-hint">Cari kata atau topik dalam seluruh bab.</p>
+            <div class="search-results" id="search-results"></div>
+            <div class="search-footer"><span>ESC</span> untuk menutup pencarian</div>
+        </div>
+    </div>
+</body>
+
+</html>
